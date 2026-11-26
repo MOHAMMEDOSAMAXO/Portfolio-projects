@@ -1,6 +1,7 @@
 # Protfolio-projects
 
   - Python
+    - [F1 2026 Las Vegas Grand Prix Telemetry Data Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/f1_data.ipynb) 
     - [Tiktok Analysis](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/Tiktok_eda.ipynb)
     - [Tiktok ML](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/Tiktok_ml.ipynb)
     - [F1 2021 Season analysis](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/F1_Data_analysis.ipynb)
