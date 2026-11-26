@@ -58,3 +58,8 @@ In this section I will list data analytics projects briefly describing the techn
 
   This project, automate the process of collecting the results of the 2025 F1 season, it collects either race-results or qualifying results. then it will create a csv file of the collected results.
   feel free to use and if you any suggestions about improving it please share it with me :)
+
+- [F1 2026 Las Vegas Grand Prix Telemetry Data Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/f1_data.ipynb)
+
+  An exploratory analysis of the 2026 Las Vegas Grand Prix using Python and FastF1. The project examines qualifying and race data through visualizations of fastest-lap speed around the circuit, speed and throttle comparisons between drivers, race lap-time trends, position changes, tyre-compound lap-time distributions, and team pace.
+
