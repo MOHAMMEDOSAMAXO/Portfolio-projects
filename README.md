@@ -8,6 +8,7 @@
     - [F1 Headlines web scraping](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/f1_news.py)
     - [F1 2025 Results web scraping](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/f1_results_scraping.py)
     - [Premier League 2024/2025 season analysis](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/epl_24_25.ipynb)
+    - [STC Viewers Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/stc_tv.ipynb)
   - Tableau
     - [EV Analysis Washington](https://public.tableau.com/views/WAEVAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
   - Power BI
