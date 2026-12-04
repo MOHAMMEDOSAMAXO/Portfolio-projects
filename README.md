@@ -64,3 +64,8 @@ In this section I will list data analytics projects briefly describing the techn
 
   An exploratory analysis of the 2026 Las Vegas Grand Prix using Python and FastF1. The project examines qualifying and race data through visualizations of fastest-lap speed around the circuit, speed and throttle comparisons between drivers, race lap-time trends, position changes, tyre-compound lap-time distributions, and team pace.
 
+- [STC Viewers Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/stc_tv.ipynb)
+
+    stc TV Content Popularity & Viewership Analysis: Analyzed over 1.04 million streaming records from stc TV Data Set_T1.xlsb in Python (pandas, plotly) to clean date/text fields, format series episodes by season and episode, rank movies, series, episodes, and genres by watch hours, total views, and unique viewers, and visualize top-performing content interactively.
+  
+
