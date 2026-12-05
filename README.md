@@ -8,6 +8,7 @@
     - [F1 Headlines web scraping](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/f1_news.py)
     - [F1 2025 Results web scraping](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/f1_results_scraping.py)
     - [Premier League 2024/2025 season analysis](https://github.com/MOHAMMEDOSAMAXO/Protfolio-projects/blob/main/epl_24_25.ipynb)
+    - [STC Viewers Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/stc_tv.ipynb)
   - Tableau
     - [EV Analysis Washington](https://public.tableau.com/views/WAEVAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
   - Power BI
@@ -62,4 +63,9 @@ In this section I will list data analytics projects briefly describing the techn
 - [F1 2026 Las Vegas Grand Prix Telemetry Data Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/f1_data.ipynb)
 
   An exploratory analysis of the 2026 Las Vegas Grand Prix using Python and FastF1. The project examines qualifying and race data through visualizations of fastest-lap speed around the circuit, speed and throttle comparisons between drivers, race lap-time trends, position changes, tyre-compound lap-time distributions, and team pace.
+
+- [STC Viewers Analysis](https://github.com/MOHAMMEDOSAMAXO/Portfolio-projects/blob/main/stc_tv.ipynb)
+
+    stc TV Content Popularity & Viewership Analysis: Analyzed over 1.04 million streaming records from stc TV Data Set_T1.xlsb in Python (pandas, plotly) to clean date/text fields, format series episodes by season and episode, rank movies, series, episodes, and genres by watch hours, total views, and unique viewers, and visualize top-performing content interactively.
+  
 
